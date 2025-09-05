@@ -119,35 +119,20 @@ body {
   box-shadow: 0 0 10px rgba(0, 247, 210, 0.4);
   background: rgba(255, 255, 255, 0.08);
 }
-
-/* Result Table */
-#result {
-  max-width: 52rem;
+.result-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 1rem 0.5rem; /* gap between columns & rows */
   margin: 2rem auto;
-  padding: 1.5rem;
-  border-radius: 1rem;
-  background: rgba(20, 35, 40, 0.9);
-  border: 1px solid rgba(0, 255, 200, 0.15);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
-  overflow-x: auto;
 }
 
-#result thead {
-  font-size: 0.8rem;
-  color: #00f7d2;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  border-bottom: 2px solid rgba(0, 255, 200, 0.25);
-}
-
-#result tbody {
-  font-family: 'Roboto Condensed', sans-serif;
-  font-size: 0.9rem;
-  color: #cceff7;
-}
-
-#result tbody tr:nth-child(even) {
+.result-row:nth-child(even) {
   background: rgba(255, 255, 255, 0.03);
+}
+
+.result-cell {
+  padding: 0.75rem 1rem;
+  text-align: center;
 }
 
 .center {

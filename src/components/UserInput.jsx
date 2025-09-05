@@ -5,13 +5,13 @@ const UserInput = ({ userInput, onChange }) => {
     <div id="user-input">
       <form onSubmit={(e) => e.preventDefault()} >
           <div>
-            <label htmlFor="initialValue">INITIAL INVESTMENT</label>
+            <label htmlFor="initialInvestment">INITIAL INVESTMENT</label>
             <input
-              id="initialValue"
+              id="initialInvestment"
               type="number"
-              name="initialValue"
+              name="initialInvestment"
               onChange={onChange}
-              value={userInput.initialValue}
+              value={userInput.initialInvestment}
             />
           </div>
 
@@ -27,13 +27,13 @@ const UserInput = ({ userInput, onChange }) => {
           </div>
 
           <div>
-            <label htmlFor="expectedDuration">EXPECTED RETURN (%)</label>
+            <label htmlFor="expectedReturn">EXPECTED RETURN (%)</label>
             <input
-              id="expectedDuration"
+              id="expectedReturn"
               type="number"
-              name="expectedDuration"
+              name="expectedReturn"
               onChange={onChange}
-              value={userInput.expectedDuration}
+              value={userInput.expectedReturn}
             />
           </div>
 

@@ -10,6 +10,7 @@ export function calculateInvestmentResults({
   expectedReturn,
   duration,
 }) {
+  
   const annualData = [];
   let investmentValue = initialInvestment;
 
@@ -23,7 +24,7 @@ export function calculateInvestmentResults({
       annualInvestment: annualInvestment, // investment added in this year
     });
   }
-
+  
   return annualData;
 }
 
